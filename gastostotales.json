@@ -1,0 +1,32 @@
+[
+    {
+        "fecha": "2026-03-27",
+        "monto": 40000,
+        "moneda": [
+            40000,
+            "COP"
+        ],
+        "categoria": "Comida",
+        "descripcion": "N/A"
+    },
+    {
+        "fecha": "2026-03-27",
+        "monto": 300,
+        "moneda": [
+            300,
+            "USD"
+        ],
+        "categoria": "Otros",
+        "descripcion": "N/A"
+    },
+    {
+        "fecha": "2026-03-27",
+        "monto": 100,
+        "moneda": [
+            100,
+            "EUR"
+        ],
+        "categoria": "Transporte",
+        "descripcion": "N/A"
+    }
+]

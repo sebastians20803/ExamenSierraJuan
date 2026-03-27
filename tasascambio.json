@@ -1,0 +1,13 @@
+[
+    { "moneda_origen": "USD",
+       "moneda_base": "COP", 
+       "tasa": 4000
+    },
+
+
+    { "moneda_origen": "EUR",
+       "moneda_base": "COP", 
+       "tasa": 5000
+    }
+
+]
